@@ -36,6 +36,6 @@ jobs:
 
       - name: Send Telegram reminder
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.8787646680:AAEsD0uEYAI13QIJKLkA2Rq1JZDmmRJG3iQ }}
+          TELEGRAM_CHAT_ID: ${{ secrets.1666033261 }}
         run: python send_reminder.py
